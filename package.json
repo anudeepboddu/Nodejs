@@ -1,11 +1,14 @@
 {
+  "name": "jenkins-node-demo",
+  "version": "1.0.0",
   "scripts": {
     "start": "node app.js",
     "test": "jest",
-    "build": "echo Build Successful"
-  }
-  {
+    "build": "echo Build Successful",
+    "lint": "eslint ."
+  },
   "devDependencies": {
+    "eslint": "^9.0.0",
     "jest": "^30.0.0"
   }
 }
