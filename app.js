@@ -1,1 +1,5 @@
-console.log("Node application started");
+function sum(a, b) {
+    return a + b;
+}
+
+module.exports = sum;
